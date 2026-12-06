@@ -86,7 +86,7 @@
 
   <!-- 한국어 -->
   <div id="lang-ko" style="display:none;">
-    <p class="meta">시행일: 2026년 9월 30일 &middot; 개발사: kkiruk studio &middot; 문의: <span class="email" id="email-ko"></span></p>
+    <p class="meta">시행일: 2026년 12월 6일 &middot; 개발사: kkiruk studio &middot; 문의: <span class="email" id="email-ko"></span></p>
     <p class="intro">kkiruk studio(이하 "당사")가 운영하는 아래 앱들의 이용약관입니다. 앱을 다운로드하거나 사용함으로써 본 약관에 동의하는 것으로 간주합니다.</p>
     <p class="tab-label">앱별로 보기</p>
     <div class="app-tabs">
@@ -98,6 +98,8 @@
       <button data-filter="talkmemo" onclick="filterApp('talkmemo')">Talk Memo</button>
       <button data-filter="honestcamera" onclick="filterApp('honestcamera')">Honest Camera</button>
       <button data-filter="cuttogether" onclick="filterApp('cuttogether')">CutTogether</button>
+      <button data-filter="newsmaker" onclick="filterApp('newsmaker')">속보메이커</button>
+      <button data-filter="capbox" onclick="filterApp('capbox')">CapBox</button>
       <button data-filter="findlocal" onclick="filterApp('findlocal')">Local Link</button>
       <button data-filter="palette2048" onclick="filterApp('palette2048')">Palette</button>
       <button data-filter="song2048" onclick="filterApp('song2048')">Song 2048</button>
@@ -145,6 +147,14 @@
       <div class="app-block" data-app="cuttogether">
         <p class="sub-label">CutTogether</p>
         <p>사진 속 사람·반려동물·물건을 기기 안에서 오려내 한 장의 스크랩북 포스터로 모으는 앱. 일회성 구매 CutTogether Pro 를 통해 물건 오리기, 인화 크기 저장, 배경 없는 저장, 추가 종이·테두리를 사용할 수 있습니다.</p>
+      </div>
+      <div class="app-block" data-app="newsmaker">
+        <p class="sub-label">속보메이커 (Newsmaker)</p>
+        <p>헤드라인 한 줄을 입력해 방송 뉴스 속보 자막 형태의 패러디 이미지(밈)를 만드는 앱 (iOS·Android). 14가지 카드 테마와 디스플레이 폰트, 사진 속 인물의 배경을 기기 안에서 지워 카드에 넣는 기능을 제공하며, 만든 카드는 이미지로 저장·공유할 수 있습니다.</p>
+      </div>
+      <div class="app-block" data-app="capbox">
+        <p class="sub-label">CapBox</p>
+        <p>사진 보관함에 쌓인 스크린샷과 사진을 폴더로 나눠 정리하는 앱 (iOS·Android). 한 장씩 또는 여러 장을 골라 폴더로 분류하고, 필요 없는 사진은 휴지통에 모아 한 번에 삭제하며, 기기 안에서 인식한 사진 속 텍스트로 사진을 검색할 수 있습니다.</p>
       </div>
       <div class="app-block" data-app="findlocal">
         <p class="sub-label">Local Link / 로컬링크</p>
@@ -372,6 +382,26 @@
       <p>교체·청소·보증 리마인더는 기기 내 로컬 알림으로만 동작합니다. 알림 표시 시점은 iOS 시스템 일정에 따르며, 기기 설정·전원 상태에 따라 지연될 수 있습니다.</p>
     </div>
 
+    <div class="section" data-app="newsmaker">
+      <h2>무료 이용 및 이용자 생성물 (속보메이커)</h2>
+      <p>속보메이커는 광고·구독·인앱 구매 없이 모든 기능을 무료로 제공하는 앱입니다. 계정 등록도 필요하지 않습니다.</p>
+      <p class="sub-label">데이터 처리</p>
+      <p>입력한 헤드라인, 카드에 넣기 위해 고른 사진, 저장한 카드 이미지와 설정은 모두 기기 내에만 저장됩니다. 사진의 배경 제거는 기기 안에서 처리되며, 사진과 카드는 당사 서버나 외부 서비스로 전송되지 않습니다. 앱을 삭제하면 함께 제거됩니다.</p>
+      <p class="sub-label">이용자 생성물과 금지 행위</p>
+      <p>속보메이커로 만든 이미지는 실제 보도가 아닌 패러디·오락용 콘텐츠입니다. 이용자는 자신이 만들고 공유하는 이미지와 그 사용에 대한 법적 책임을 지며, 실제 언론사·방송사나 실제 보도를 사칭하는 용도, 타인을 사칭하는 용도, 허위 정보를 사실처럼 유포하는 용도, 타인의 명예를 훼손하거나 저작권·초상권·프라이버시 등 제3자의 권리를 침해하는 용도로 앱을 사용해서는 안 됩니다.</p>
+      <p class="sub-label">알림</p>
+      <p>사용자가 알림을 허용하면 앱이 준비한 속보 문구가 기기 내 로컬 알림으로 표시될 수 있습니다. 알림은 기기 내에서만 처리되며 외부 서버로 전송되지 않습니다.</p>
+    </div>
+
+    <div class="section" data-app="capbox">
+      <h2>무료 이용 (CapBox)</h2>
+      <p>CapBox는 광고·구독·인앱 구매 없이 모든 기능을 무료로 제공하는 앱입니다. 계정 등록도 필요하지 않습니다.</p>
+      <p class="sub-label">사진 접근 및 데이터 처리</p>
+      <p>앱은 스크린샷과 사진을 찾아 정리하기 위해 사진 접근 권한을 요청합니다. 사진 속 텍스트 인식과 분류·검색은 모두 기기 안에서 처리되며, 사진과 인식된 텍스트는 당사 서버나 외부 서비스로 전송되지 않습니다. 권한은 기기 설정에서 언제든지 변경할 수 있습니다.</p>
+      <p class="sub-label">사진 정리와 삭제</p>
+      <p>폴더 정리 결과는 기기 사진 보관함(갤러리)의 앨범·폴더에 반영될 수 있습니다. 휴지통에 모은 사진의 삭제는 시스템 또는 앱의 확인 창에서 이용자가 승인한 경우에만 실행되며, 삭제한 사진의 복구 가능 여부는 기기 운영체제와 그 버전에 따라 다릅니다. 이용자가 승인한 삭제로 인한 데이터 손실에 대해서는 고의 또는 중대한 과실이 없는 한 당사는 책임을 지지 않습니다.</p>
+    </div>
+
     <div class="section" data-app="salarycharm">
       <h2>직장인 부적 데이터 처리</h2>
       <p class="sub-label">로컬 저장</p>
@@ -529,7 +559,7 @@
 
   <!-- English -->
   <div id="lang-en">
-    <p class="meta">Effective: September 30, 2026 &middot; Developer: kkiruk studio &middot; Contact: <span class="email" id="email-en"></span></p>
+    <p class="meta">Effective: December 6, 2026 &middot; Developer: kkiruk studio &middot; Contact: <span class="email" id="email-en"></span></p>
     <p class="intro">These Terms of Service govern your use of the apps operated by kkiruk studio ("we"). By downloading or using our apps, you agree to these terms.</p>
     <p class="tab-label">Filter by app</p>
     <div class="app-tabs">
@@ -541,6 +571,8 @@
       <button data-filter="talkmemo" onclick="filterApp('talkmemo')">Talk Memo</button>
       <button data-filter="honestcamera" onclick="filterApp('honestcamera')">Honest Camera</button>
       <button data-filter="cuttogether" onclick="filterApp('cuttogether')">CutTogether</button>
+      <button data-filter="newsmaker" onclick="filterApp('newsmaker')">Newsmaker</button>
+      <button data-filter="capbox" onclick="filterApp('capbox')">CapBox</button>
       <button data-filter="findlocal" onclick="filterApp('findlocal')">Local Link</button>
       <button data-filter="palette2048" onclick="filterApp('palette2048')">Palette</button>
       <button data-filter="song2048" onclick="filterApp('song2048')">Song 2048</button>
@@ -588,6 +620,14 @@
       <div class="app-block" data-app="cuttogether">
         <p class="sub-label">CutTogether</p>
         <p>An app that cuts the people, pets, and things out of your photos on device and gathers them onto a single scrapbook poster. A one-time CutTogether Pro purchase adds object cut-outs, print-size export, transparent saving, and extra papers and edges.</p>
+      </div>
+      <div class="app-block" data-app="newsmaker">
+        <p class="sub-label">Newsmaker (속보메이커)</p>
+        <p>An app for making parody images (memes) styled as breaking-news captions from a TV broadcast — just type a single headline (iOS &amp; Android). It offers 14 card themes, display fonts, and a feature that removes the background from a person in your photo on device so you can place them on the card. Finished cards can be saved as images and shared.</p>
+      </div>
+      <div class="app-block" data-app="capbox">
+        <p class="sub-label">CapBox</p>
+        <p>An app for sorting the screenshots and photos piling up in your photo library into folders (iOS &amp; Android). File photos into folders one at a time or in batches, collect the ones you don't need in a trash to delete them all at once, and search your photos by the text recognized inside them on device.</p>
       </div>
       <div class="app-block" data-app="findlocal">
         <p class="sub-label">Local Link / 로컬링크</p>
@@ -813,6 +853,26 @@
       <p>The product details you enter, the photos you attach, and your notification and preference settings are all stored only on your device (SwiftData store, app container, and UserDefaults). They are not transmitted or synced to our servers or any external service, and are removed when you uninstall the app. See the <a href="https://kkiruk-studio.github.io/privacy-policy-app/" target="_blank" class="email">Privacy Policy</a> for details.</p>
       <p class="sub-label">Notifications</p>
       <p>Replacement, cleaning, and warranty reminders run as on-device local notifications only. Their timing follows the iOS system schedule and may be delayed depending on device settings and power state.</p>
+    </div>
+
+    <div class="section" data-app="newsmaker">
+      <h2>Free Use &amp; User Creations (Newsmaker)</h2>
+      <p>Newsmaker is a free app with no advertising, no subscriptions, and no in-app purchases. No account registration is required.</p>
+      <p class="sub-label">Data Processing</p>
+      <p>The headlines you enter, the photos you pick to place on a card, the card images you save, and your settings are all stored only on your device. Background removal for photos is processed on device, and your photos and cards are not transmitted to our servers or any external service. They are removed when you uninstall the app.</p>
+      <p class="sub-label">User Creations and Prohibited Conduct</p>
+      <p>Images made with Newsmaker are parody and entertainment content, not real news reports. You are responsible for the images you create and share and for how they are used. You must not use the app to impersonate a real news organization, broadcaster, or actual news report, to impersonate another person, to spread false information as if it were fact, to defame others, or to infringe the copyright, portrait rights, privacy, or other rights of third parties.</p>
+      <p class="sub-label">Notifications</p>
+      <p>If you allow notifications, headlines prepared by the app may appear as on-device local notifications. They are processed entirely on-device and are never transmitted to external servers.</p>
+    </div>
+
+    <div class="section" data-app="capbox">
+      <h2>Free Use (CapBox)</h2>
+      <p>CapBox is a free app with no advertising, no subscriptions, and no in-app purchases. No account registration is required.</p>
+      <p class="sub-label">Photo Access and Data Processing</p>
+      <p>The app requests photo library access to find and organize your screenshots and photos. Text recognition, sorting, and search are all processed on your device; your photos and the recognized text are not transmitted to our servers or any external service. You can change this permission at any time in your device settings.</p>
+      <p class="sub-label">Organizing and Deleting Photos</p>
+      <p>Folders you organize may be reflected as albums or folders in your device's photo library (gallery). Photos collected in the trash are deleted only after you approve the deletion in a system or in-app confirmation dialog, and whether deleted photos can be recovered depends on your device's operating system and its version. We are not responsible for data loss resulting from deletions you approve, except in cases of intentional or gross negligence.</p>
     </div>
 
     <div class="section" data-app="salarycharm">
